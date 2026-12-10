@@ -1,0 +1,17 @@
+[project]
+name = "auraear"
+version = "0.1.0"
+description = "AuraEar: Bidirectional Context-Aware AI Personal Radio (Audio Scene + Voice Feedback + Multimodal Sensing)"
+readme = "README.md"
+authors = [
+    { name = "retsnom-aw", email = "harper.wang@harper-chen.top" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+auraear = "auraear:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
